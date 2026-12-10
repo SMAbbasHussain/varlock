@@ -20,6 +20,12 @@
 
 
 
+
+## 0.6.0
+<sub>2026-12-10</sub>
+
+- [#1353](https://github.com/dmno-dev/varlock/pull/1353)  *(minor)* Thanks [@jsskeen-utah](https://github.com/jsskeen-utah)! - Restrict email variables to specific domains with the allowedDomains option.
+
 ## 0.5.2
 <sub>2026-12-08</sub>
 

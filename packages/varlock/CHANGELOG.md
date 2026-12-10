@@ -37,6 +37,15 @@
 
 
 
+
+## 1.27.0
+<sub>2026-12-10</sub>
+
+- [#1353](https://github.com/dmno-dev/varlock/pull/1353)  *(minor)* Thanks [@jsskeen-utah](https://github.com/jsskeen-utah)! - Restrict email variables to specific domains with the allowedDomains option.
+- [#1356](https://github.com/dmno-dev/varlock/pull/1356)  *(patch)* - Fix crash when a conditional `@disable` is combined with `@defaultSensitive` in the same file
+- [#1359](https://github.com/dmno-dev/varlock/pull/1359)  *(patch)*
+  Mask sensitive values that appear in resolution errors (e.g. a token echoed back by an HTTP client), and reject Doppler service tokens containing whitespace or control characters instead of passing them to fetch
+
 ## 1.26.0
 <sub>2026-12-08</sub>
 
